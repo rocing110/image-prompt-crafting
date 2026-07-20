@@ -1,0 +1,11 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# secrets (never commit tokens)
+.env
+*.local
+
+# archives / build output
+*.zip
